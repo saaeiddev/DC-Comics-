@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f6e8c6">
+  <meta name="description" content="An interactive comic-book-inspired encyclopedia of the DC Universe. Explore iconic heroes, villains, teams and worlds in 3D.">
+  <title>DC Comics — The Living Archive</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ticker"><div class="ticker-track">
+    <span>THE LIVING ARCHIVE</span><b>✦</b><span>HEROES</span><b>✦</b><span>VILLAINS</span><b>✦</b><span>LEGENDS</span><b>✦</b><span>THE MULTIVERSE</span><b>✦</b>
+    <span>THE LIVING ARCHIVE</span><b>✦</b><span>HEROES</span><b>✦</b><span>VILLAINS</span><b>✦</b><span>LEGENDS</span><b>✦</b><span>THE MULTIVERSE</span><b>✦</b>
+  </div></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="DC Comics Living Archive home"><span class="brand-mark">DC</span><span class="brand-name">COMICS <small>THE LIVING ARCHIVE</small></span></a>
+    <nav class="main-nav" aria-label="Main navigation"><a href="#characters">CHARACTERS</a><a href="#teams">TEAMS</a><a href="#worlds">WORLDS</a><a href="#about">ABOUT</a></nav>
+    <a class="header-issue" href="#characters"><span>ISSUE</span><strong>001</strong><i>↗</i></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+  </header>
+
+  <main>
+    <section class="hero-section" id="home">
+      <div class="hero-bg-dots"></div>
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-star">✦</span> THE DEFINITIVE FAN ARCHIVE <span class="eyebrow-line"></span></div>
+        <h1>THE UNIVERSE<br>IS A <em>STORY.</em></h1>
+        <p class="hero-subtitle">Every legend has a beginning. Every villain has a reason. Step inside the worlds, people and rivalries that make the DC Universe unforgettable.</p>
+        <div class="hero-actions"><a class="comic-button button-yellow" href="#characters">EXPLORE THE ARCHIVE <span>↘</span></a><button class="text-button" id="meetBatman">MEET THE DARK KNIGHT <span>→</span></button></div>
+        <div class="hero-stamps"><div class="stamp"><strong>HEROES</strong><span>WHO INSPIRE</span></div><div class="stamp stamp-red"><strong>VILLAINS</strong><span>WHO DEFINE THEM</span></div><div class="stamp stamp-blue"><strong>WORLDS</strong><span>WITHOUT LIMITS</span></div></div>
+      </div>
+      <div class="hero-art">
+        <div class="burst burst-one"></div><div class="burst burst-two"></div>
+        <div class="hero-caption caption-top"><span>FIG. 001</span><strong>THE CAPED CRUSADER</strong></div>
+        <div class="hero-viewer-frame">
+          <div class="viewer-topline"><span><i class="live-dot"></i> 3D ARCHIVE / LIVE MODEL</span><span class="viewer-top-id">BATMAN · EARTH-0</span></div>
+          <iframe id="heroViewer" title="Interactive 3D Batman model" src="https://sketchfab.com/models/b8678f8039454dfb836006f69ffdf03e/embed?autostart=1&amp;preload=1&amp;ui_controls=1&amp;ui_infos=1&amp;ui_hint=0&amp;ui_theme=dark&amp;dnt=1" allow="autoplay; fullscreen; xr-spatial-tracking" allowfullscreen loading="eager"></iframe>
+          <div class="viewer-bottomline"><span>DRAG TO ROTATE</span><span>SCROLL TO ZOOM</span><span>↗ <a href="https://sketchfab.com/3d-models/batmantexturedrigged-b8678f8039454dfb836006f69ffdf03e" target="_blank" rel="noreferrer">MODEL SOURCE</a></span></div>
+        </div>
+        <div class="hero-speech"><span>THE NIGHT<br>IS HIS.</span><b>!</b></div>
+        <div class="hero-side-note">GOTHAM CITY<br>EST. EARTH-0</div>
+        <div class="hero-caption caption-bottom"><strong>NO SUPERPOWERS. NO EXCUSES.</strong><span>THE BATMAN FILE</span></div>
+      </div>
+      <div class="hero-bottom-note"><span>AN UNOFFICIAL FAN-MADE ENCYCLOPEDIA</span><span>SCROLL TO DISCOVER ↓</span></div>
+    </section>
+
+    <section class="intro-strip"><div class="intro-label">INSIDE THIS ISSUE</div><div class="intro-stat"><strong>06</strong><span>3D CHARACTER FILES</span></div><div class="intro-stat"><strong>04</strong><span>ICONIC TEAMS</span></div><div class="intro-stat"><strong>∞</strong><span>STORIES TO DISCOVER</span></div><div class="intro-tag">WELCOME TO THE MULTIVERSE <span>✦</span></div></section>
+
+    <section class="archive-section section-pad" id="characters">
+      <div class="section-heading"><div><div class="section-kicker">01 / THE PEOPLE BEHIND THE LEGENDS</div><h2>CHARACTER <em>FILES</em><span class="heading-dot">.</span></h2><p>Meet the icons. Inspect their worlds. Get closer with interactive 3D models.</p></div><div class="issue-sticker"><span>THE</span><strong>DC</strong><span>INDEX</span><small>VOL. 01</small></div></div>
+      <div class="archive-toolbar">
+        <div class="filter-tabs" role="group" aria-label="Filter characters"><button class="filter-btn active" data-filter="all">ALL FILES <span>06</span></button><button class="filter-btn" data-filter="hero">HEROES</button><button class="filter-btn" data-filter="villain">VILLAINS</button><button class="filter-btn" data-filter="antihero">ANTI-HEROES</button></div>
+        <label class="search-box"><span aria-hidden="true">⌕</span><input type="search" id="characterSearch" placeholder="SEARCH THE ARCHIVE..." autocomplete="off"><kbd>↵</kbd></label>
+      </div>
+      <div class="character-grid" id="characterGrid" aria-live="polite"></div><div class="empty-state" id="emptyState" hidden>NO MATCH FOUND. TRY ANOTHER NAME OR ALIAS.</div>
+      <div class="archive-footnote"><span>✦</span> SELECT ANY FILE TO OPEN ITS FULL CHARACTER DOSSIER + 3D VIEWER.</div>
+    </section>
+
+    <section class="quote-panel"><div class="quote-halftone"></div><div class="quote-mark">“</div><blockquote>IT'S NOT WHO I AM<br><em>BENEATH THE MASK,</em><br>BUT WHAT I DO<br>THAT DEFINES ME.</blockquote><div class="quote-credit">— THE DC UNIVERSE, REIMAGINED</div><div class="quote-side">THE<br>HERO<br>WITHIN</div></section>
+
+    <section class="teams-section section-pad" id="teams">
+      <div class="section-heading compact-heading"><div><div class="section-kicker">02 / ALLIANCES & RIVALRIES</div><h2>THE <em>TEAMS</em><span class="heading-dot">.</span></h2><p>Because even legends need backup.</p></div><div class="section-number">02</div></div>
+      <div class="team-grid">
+        <article class="team-card team-blue"><div class="team-card-top"><span>EARTH'S GREATEST</span><b>01</b></div><div class="team-symbol">JL</div><h3>JUSTICE LEAGUE</h3><p>The world's most iconic heroes, united to defend it.</p><div class="team-members">BATMAN · SUPERMAN · WONDER WOMAN</div></article>
+        <article class="team-card team-red"><div class="team-card-top"><span>GOTHAM'S LEGACY</span><b>02</b></div><div class="team-symbol">🦇</div><h3>THE BAT-FAMILY</h3><p>A chosen family bound by the mission to protect Gotham.</p><div class="team-members">BATMAN · NIGHTWING · ROBIN</div></article>
+        <article class="team-card team-yellow"><div class="team-card-top"><span>CHAOS WITH A CAUSE</span><b>03</b></div><div class="team-symbol">SS</div><h3>SUICIDE SQUAD</h3><p>Dangerous missions. Unlikely alliances. Very little trust.</p><div class="team-members">HARLEY QUINN · DEADSHOT · KING SHARK</div></article>
+        <article class="team-card team-purple"><div class="team-card-top"><span>THE DARK SIDE</span><b>04</b></div><div class="team-symbol">☠</div><h3>LEGION OF DOOM</h3><p>Some of the world's most formidable villains, together.</p><div class="team-members">LEX LUTHOR · JOKER · CHEETAH</div></article>
+      </div>
+      <p class="section-footnote">TEAM ROSTERS VARY ACROSS COMIC RUNS, ERAS AND CONTINUITIES.</p>
+    </section>
+
+    <section class="worlds-section section-pad" id="worlds">
+      <div class="section-heading compact-heading"><div><div class="section-kicker">03 / PLACES THAT BECAME LEGENDS</div><h2>WORLDS & <em>REALMS</em><span class="heading-dot">.</span></h2><p>From rain-soaked rooftops to cities beyond the stars.</p></div><div class="section-number">03</div></div>
+      <div class="world-grid">
+        <article class="world-card gotham"><span class="world-index">WORLD 001</span><div class="world-glyph">G</div><div><h3>GOTHAM CITY</h3><p>Where shadows have a name.</p></div><span class="world-arrow">↗</span></article>
+        <article class="world-card metropolis"><span class="world-index">WORLD 002</span><div class="world-glyph">M</div><div><h3>METROPOLIS</h3><p>The city of tomorrow.</p></div><span class="world-arrow">↗</span></article>
+        <article class="world-card themyscira"><span class="world-index">WORLD 003</span><div class="world-glyph">Θ</div><div><h3>THEMYSCIRA</h3><p>Home of the Amazons.</p></div><span class="world-arrow">↗</span></article>
+        <article class="world-card atlantis"><span class="world-index">WORLD 004</span><div class="world-glyph">A</div><div><h3>ATLANTIS</h3><p>A kingdom beneath the waves.</p></div><span class="world-arrow">↗</span></article>
+      </div>
+    </section>
+
+    <section class="about-panel section-pad" id="about">
+      <div class="about-stamp">UNOFFICIAL<br>FAN PROJECT</div>
+      <div><div class="section-kicker">04 / ABOUT THIS ARCHIVE</div><h2>MADE FOR THE<br><em>LOVE OF COMICS.</em></h2><p>The Living Archive is an independent fan-made exploration of DC characters, teams and worlds. Character 3D models are embedded from Sketchfab and credited to their respective creators with the license shown in each dossier.</p></div>
+      <div class="about-side"><span>NOT AFFILIATED WITH</span><strong>DC<br>WBD</strong><span>OR THEIR PARTNERS</span></div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><a class="brand footer-brand" href="#home"><span class="brand-mark">DC</span><span class="brand-name">COMICS <small>THE LIVING ARCHIVE</small></span></a><div class="footer-copy">AN UNOFFICIAL FAN-MADE PROJECT. DC, ITS CHARACTERS AND RELATED MARKS ARE THE PROPERTY OF THEIR RESPECTIVE OWNERS.</div><a href="#home" class="back-top">BACK TO TOP ↑</a></footer>
+
+  <div class="modal-backdrop" id="characterModal" aria-hidden="true">
+    <section class="character-modal" role="dialog" aria-modal="true" aria-labelledby="modalName">
+      <button class="modal-close" id="modalClose" aria-label="Close character dossier">×</button>
+      <div class="modal-top"><div class="modal-kicker" id="modalKicker">CHARACTER DOSSIER / EARTH-0</div><div class="modal-number" id="modalNumber">FILE 001</div></div>
+      <div class="modal-layout">
+        <div class="modal-model-column"><div class="modal-model-frame"><div class="modal-model-label"><i class="live-dot"></i> INTERACTIVE 3D MODEL</div><iframe id="modalViewer" title="Interactive character 3D model" allow="autoplay; fullscreen; xr-spatial-tracking" allowfullscreen loading="lazy"></iframe></div><div class="model-credit" id="modelCredit"></div><div class="model-instructions">DRAG TO ROTATE · SCROLL TO ZOOM · USE THE VIEWER CONTROLS</div></div>
+        <div class="modal-info"><div class="modal-category" id="modalCategory">HERO / DETECTIVE</div><h2 id="modalName">BATMAN</h2><div class="modal-alias" id="modalAlias">THE DARK KNIGHT</div><p class="modal-summary" id="modalSummary"></p>
+          <div class="modal-facts"><div><span>REAL NAME</span><strong id="modalRealName"></strong></div><div><span>FIRST APPEARANCE</span><strong id="modalFirst"></strong></div><div><span>BASE OF OPERATIONS</span><strong id="modalBase"></strong></div><div><span>KNOWN ALLIANCE</span><strong id="modalTeam"></strong></div></div>
+          <div class="powers-heading">ABILITIES & SKILLS <span>✦</span></div><div class="power-list" id="modalPowers"></div><a class="source-link" id="modalSource" href="#" target="_blank" rel="noreferrer">OPEN ORIGINAL 3D MODEL ↗</a>
+        </div>
+      </div>
+      <div class="modal-bottom"><span>THE LIVING ARCHIVE · CHARACTER FILE</span><span>UNOFFICIAL FAN PROJECT</span></div>
+    </section>
+  </div>
+  <script src="app.js" defer></script>
+</body>
+</html>
