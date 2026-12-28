@@ -46,3 +46,15 @@ Open index.html in a modern browser. An internet connection is required for Goog
 ## Disclaimer
 
 This is an independent, unofficial fan-made project and is not affiliated with, endorsed by, or sponsored by DC, Warner Bros. Discovery or their partners. DC characters, names, logos and related intellectual property belong to their respective owners.
+
+
+## Bat-Garage — Interactive Batmobile models
+
+The vehicle archive includes two selectable Sketchfab models, embedded in the Bat-Garage section:
+
+| Edition | Creator | Detail | License | Model |
+| --- | --- | --- | --- | --- |
+| The Batman (2022) Batmobile | ImADefaultCube117 | 1.3M triangles | CC Attribution | [Sketchfab](https://sketchfab.com/3d-models/the-batman-2022-batmobile-53ee4c6aa8df4315993a99f0fddb35c9) |
+| The Tumbler (The Dark Knight Trilogy) | Light.k | 202.5K triangles | CC Attribution | [Sketchfab](https://sketchfab.com/3d-models/the-tumbler-textured-and-rigged-3543bd1c6e6e48c9b55fded42329516a) |
+
+The two editions are loaded into the interactive viewer on selection. Preserve creator attribution and respect each model's license.
