@@ -43,3 +43,44 @@ document.getElementById("meetBatman").addEventListener("click",function(){openCh
 document.getElementById("menuToggle").addEventListener("click",function(){const nav=document.querySelector(".main-nav");const isOpen=nav.classList.toggle("nav-open");this.setAttribute("aria-expanded",String(isOpen));});
 document.querySelectorAll(".main-nav a").forEach(function(link){link.addEventListener("click",function(){document.querySelector(".main-nav").classList.remove("nav-open");document.getElementById("menuToggle").setAttribute("aria-expanded","false");});});
 renderCharacters();
+
+
+const batmobileVariants = {
+  batman2022: {
+    uid:"53ee4c6aa8df4315993a99f0fddb35c9",
+    edition:"THE BATMAN (2022)",
+    alias:"THE BATMAN · 2022 EDITION",
+    description:"A brutal, road-built muscle car with a menacing silhouette. This 3D model is based on the 2022 film interpretation of the Batmobile, with detailed geometry and separate materials.",
+    triangles:"1.3M triangles",
+    creator:"ImADefaultCube117",
+    license:"CC Attribution",
+    url:"https://sketchfab.com/3d-models/the-batman-2022-batmobile-53ee4c6aa8df4315993a99f0fddb35c9"
+  },
+  tumbler: {
+    uid:"3543bd1c6e6e48c9b55fded42329516a",
+    edition:"THE DARK KNIGHT TRILOGY",
+    alias:"THE TUMBLER · ARMORED ASSAULT VEHICLE",
+    description:"The imposing Tumbler from The Dark Knight trilogy: a heavily armored, tactical Batmobile with a compact, aggressive silhouette. This textured and rigged model is built with game-ready detail.",
+    triangles:"202.5K triangles",
+    creator:"Light.k",
+    license:"CC Attribution",
+    url:"https://sketchfab.com/3d-models/the-tumbler-textured-and-rigged-3543bd1c6e6e48c9b55fded42329516a"
+  }
+};
+const batmobileViewer=document.getElementById("batmobileViewer");
+if(batmobileViewer){
+  document.querySelectorAll(".vehicle-choice").forEach(function(button){
+    button.addEventListener("click",function(){
+      const variant=batmobileVariants[button.dataset.vehicle];
+      if(!variant)return;
+      document.querySelectorAll(".vehicle-choice").forEach(function(item){item.classList.toggle("active",item===button);});
+      document.getElementById("vehicleEdition").textContent=variant.edition;
+      document.getElementById("vehicleAlias").textContent=variant.alias;
+      document.getElementById("vehicleDescription").textContent=variant.description;
+      document.getElementById("vehicleTriangles").textContent=variant.triangles;
+      document.getElementById("vehicleCreator").textContent=variant.creator;
+      document.getElementById("vehicleCredit").innerHTML='3D model by <strong>'+escapeHtml(variant.creator)+'</strong> · '+escapeHtml(variant.license)+'. <a href="'+variant.url+'" target="_blank" rel="noreferrer">View original model ↗</a>';
+      batmobileViewer.src="https://sketchfab.com/models/"+variant.uid+"/embed?autostart=1&preload=1&ui_controls=1&ui_infos=1&ui_hint=0&ui_theme=dark&dnt=1";
+    });
+  });
+}
