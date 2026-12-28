@@ -16,7 +16,7 @@
   </div></div>
   <header class="site-header">
     <a class="brand" href="#home" aria-label="DC Comics Living Archive home"><span class="brand-mark">DC</span><span class="brand-name">COMICS <small>THE LIVING ARCHIVE</small></span></a>
-    <nav class="main-nav" aria-label="Main navigation"><a href="#characters">CHARACTERS</a><a href="#teams">TEAMS</a><a href="#worlds">WORLDS</a><a href="#about">ABOUT</a></nav>
+    <nav class="main-nav" aria-label="Main navigation"><a href="#characters">CHARACTERS</a><a href="#teams">TEAMS</a><a href="#vehicles">BAT-GARAGE</a><a href="#worlds">WORLDS</a><a href="#about">ABOUT</a></nav>
     <a class="header-issue" href="#characters"><span>ISSUE</span><strong>001</strong><i>↗</i></a>
     <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
   </header>
@@ -71,8 +71,46 @@
       <p class="section-footnote">TEAM ROSTERS VARY ACROSS COMIC RUNS, ERAS AND CONTINUITIES.</p>
     </section>
 
+    <section class="garage-section section-pad" id="vehicles">
+      <div class="garage-heading">
+        <div>
+          <div class="section-kicker">03 / GOTHAM'S MOST ICONIC MACHINE</div>
+          <h2>THE <em>BAT-GARAGE</em><span class="heading-dot">.</span></h2>
+          <p>Not just a car. An extension of the Dark Knight's mission.</p>
+        </div>
+        <div class="garage-stamp">WAYNE<br>INDUSTRIES<br><small>CLASSIFIED</small></div>
+      </div>
+      <div class="garage-layout">
+        <div class="garage-viewer-wrap">
+          <div class="garage-viewer-head"><span><i class="live-dot"></i> VEHICLE ARCHIVE / INTERACTIVE 3D</span><span id="vehicleEdition">THE BATMAN (2022)</span></div>
+          <div class="garage-viewer">
+            <iframe id="batmobileViewer" title="Interactive 3D Batmobile model" src="https://sketchfab.com/models/53ee4c6aa8df4315993a99f0fddb35c9/embed?autostart=1&amp;preload=1&amp;ui_controls=1&amp;ui_infos=1&amp;ui_hint=0&amp;ui_theme=dark&amp;dnt=1" allow="autoplay; fullscreen; xr-spatial-tracking" allowfullscreen loading="lazy"></iframe>
+            <div class="garage-viewer-overlay"><span>DRAG TO ROTATE</span><span>SCROLL TO ZOOM</span><span>FULL 3D VIEW ↗</span></div>
+          </div>
+          <div class="garage-switcher" role="group" aria-label="Choose Batmobile version">
+            <button type="button" class="vehicle-choice active" data-vehicle="batman2022">THE BATMAN · 2022 <span>01</span></button>
+            <button type="button" class="vehicle-choice" data-vehicle="tumbler">THE TUMBLER <span>02</span></button>
+          </div>
+          <div class="garage-model-credit" id="vehicleCredit">3D model by <strong>ImADefaultCube117</strong> · CC Attribution. <a href="https://sketchfab.com/3d-models/the-batman-2022-batmobile-53ee4c6aa8df4315993a99f0fddb35c9" target="_blank" rel="noreferrer">View original model ↗</a></div>
+        </div>
+        <aside class="garage-info">
+          <div class="garage-classification">WAYNE TECH / VEHICLE FILE 001</div>
+          <h3 id="vehicleName">THE BATMOBILE</h3>
+          <div class="garage-alias" id="vehicleAlias">THE BATMAN · 2022 EDITION</div>
+          <p id="vehicleDescription">A brutal, road-built muscle car with a menacing silhouette. This 3D model is based on the 2022 film interpretation of the Batmobile, with detailed geometry and separate materials.</p>
+          <div class="vehicle-specs">
+            <div><span>MODEL DETAIL</span><strong id="vehicleTriangles">1.3M triangles</strong></div>
+            <div><span>CREATOR</span><strong id="vehicleCreator">ImADefaultCube117</strong></div>
+            <div><span>MODEL FORMAT</span><strong>SKETCHFAB 3D EMBED</strong></div>
+            <div><span>ARCHIVE STATUS</span><strong>INTERACTIVE VIEWER</strong></div>
+          </div>
+          <div class="garage-note"><span>!</span><p>Choose an edition to inspect another Batmobile design. Drag the model to rotate it and scroll to zoom.</p></div>
+        </aside>
+      </div>
+    </section>
+
     <section class="worlds-section section-pad" id="worlds">
-      <div class="section-heading compact-heading"><div><div class="section-kicker">03 / PLACES THAT BECAME LEGENDS</div><h2>WORLDS & <em>REALMS</em><span class="heading-dot">.</span></h2><p>From rain-soaked rooftops to cities beyond the stars.</p></div><div class="section-number">03</div></div>
+      <div class="section-heading compact-heading"><div><div class="section-kicker">04 / PLACES THAT BECAME LEGENDS</div><h2>WORLDS & <em>REALMS</em><span class="heading-dot">.</span></h2><p>From rain-soaked rooftops to cities beyond the stars.</p></div><div class="section-number">03</div></div>
       <div class="world-grid">
         <article class="world-card gotham"><span class="world-index">WORLD 001</span><div class="world-glyph">G</div><div><h3>GOTHAM CITY</h3><p>Where shadows have a name.</p></div><span class="world-arrow">↗</span></article>
         <article class="world-card metropolis"><span class="world-index">WORLD 002</span><div class="world-glyph">M</div><div><h3>METROPOLIS</h3><p>The city of tomorrow.</p></div><span class="world-arrow">↗</span></article>
@@ -83,7 +121,7 @@
 
     <section class="about-panel section-pad" id="about">
       <div class="about-stamp">UNOFFICIAL<br>FAN PROJECT</div>
-      <div><div class="section-kicker">04 / ABOUT THIS ARCHIVE</div><h2>MADE FOR THE<br><em>LOVE OF COMICS.</em></h2><p>The Living Archive is an independent fan-made exploration of DC characters, teams and worlds. Character 3D models are embedded from Sketchfab and credited to their respective creators with the license shown in each dossier.</p></div>
+      <div><div class="section-kicker">05 / ABOUT THIS ARCHIVE</div><h2>MADE FOR THE<br><em>LOVE OF COMICS.</em></h2><p>The Living Archive is an independent fan-made exploration of DC characters, teams and worlds. Character 3D models are embedded from Sketchfab and credited to their respective creators with the license shown in each dossier.</p></div>
       <div class="about-side"><span>NOT AFFILIATED WITH</span><strong>DC<br>WBD</strong><span>OR THEIR PARTNERS</span></div>
     </section>
   </main>
