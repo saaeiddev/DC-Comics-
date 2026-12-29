@@ -65,6 +65,16 @@ const batmobileVariants = {
     creator:"Light.k",
     license:"CC Attribution",
     url:"https://sketchfab.com/3d-models/the-tumbler-textured-and-rigged-3543bd1c6e6e48c9b55fded42329516a"
+  },
+  batmobile1989: {
+    uid:"ce3cdc1af30448019458beae1ca97eb6",
+    edition:"BATMAN (1989) · CLASSIC BATMOBILE",
+    alias:"THE CLASSIC BATMOBILE · 1989",
+    description:"The classic, long-bodied Batmobile with its signature front turbine intake, sculpted fenders and sweeping rear fins — a close match to the reference vehicle. This detailed Sketchfab model is listed by its creator, Guxart3D.",
+    triangles:"411.7K triangles",
+    creator:"Guxart3D",
+    license:"Sketchfab Store · creator terms apply",
+    url:"https://sketchfab.com/3d-models/batmobile-1989-batman-ce3cdc1af30448019458beae1ca97eb6"
   }
 };
 const batmobileViewer=document.getElementById("batmobileViewer");
