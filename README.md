@@ -56,5 +56,6 @@ The vehicle archive includes two selectable Sketchfab models, embedded in the Ba
 | --- | --- | --- | --- | --- |
 | The Batman (2022) Batmobile | ImADefaultCube117 | 1.3M triangles | CC Attribution | [Sketchfab](https://sketchfab.com/3d-models/the-batman-2022-batmobile-53ee4c6aa8df4315993a99f0fddb35c9) |
 | The Tumbler (The Dark Knight Trilogy) | Light.k | 202.5K triangles | CC Attribution | [Sketchfab](https://sketchfab.com/3d-models/the-tumbler-textured-and-rigged-3543bd1c6e6e48c9b55fded42329516a) |
+| Classic Batmobile (1989) | Guxart3D | 411.7K triangles | See Sketchfab Store listing for creator terms | [Sketchfab](https://sketchfab.com/3d-models/batmobile-1989-batman-ce3cdc1af30448019458beae1ca97eb6) |
 
 The two editions are loaded into the interactive viewer on selection. Preserve creator attribution and respect each model's license.
